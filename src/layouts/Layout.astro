@@ -20,7 +20,8 @@ const currentPath = Astro.url.pathname;
   <meta name="description" content={description} />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800;900&display=swap" /></noscript>
   <link rel="icon" type="image/png" href="/favicon.png" />
   <meta name="seznam-wmt" content="3Wl2QDajexE7HptU9p8q2i8nvMGpTHZH" />
   <!-- Google Analytics - loaded only after cookie consent -->
